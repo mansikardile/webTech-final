@@ -19,7 +19,10 @@ app.use(express.json({ limit: '100kb' }));
 app.use(express.urlencoded({ extended: true, limit: '100kb' }));
 
 // Ensure inquiries, meetings & calendar storage directory exists
-const dataDir = path.resolve(__dirname, 'data');
+// On Vercel serverless, the repo directory is read-only, so copy seed data to /tmp/data
+const seedDataDir = path.resolve(__dirname, 'data');
+const isVercel = !!process.env.VERCEL;
+const dataDir = isVercel ? '/tmp/data' : seedDataDir;
 const inquiriesFile = path.resolve(dataDir, 'inquiries.json');
 const meetingsFile = path.resolve(dataDir, 'meetings.json');
 const calendarFile = path.resolve(dataDir, 'calendar.json');
@@ -28,16 +31,16 @@ if (!fs.existsSync(dataDir)) {
   fs.mkdirSync(dataDir, { recursive: true });
 }
 
-if (!fs.existsSync(inquiriesFile)) {
-  fs.writeFileSync(inquiriesFile, JSON.stringify([], null, 2), 'utf-8');
-}
-
-if (!fs.existsSync(meetingsFile)) {
-  fs.writeFileSync(meetingsFile, JSON.stringify([], null, 2), 'utf-8');
-}
-
-if (!fs.existsSync(calendarFile)) {
-  fs.writeFileSync(calendarFile, JSON.stringify([], null, 2), 'utf-8');
+for (const fileName of ['inquiries.json', 'meetings.json', 'calendar.json']) {
+  const targetPath = path.resolve(dataDir, fileName);
+  if (!fs.existsSync(targetPath)) {
+    const seedPath = path.resolve(seedDataDir, fileName);
+    if (isVercel && fs.existsSync(seedPath)) {
+      fs.copyFileSync(seedPath, targetPath);
+    } else {
+      fs.writeFileSync(targetPath, JSON.stringify([], null, 2), 'utf-8');
+    }
+  }
 }
 
 // Helper: Convert UTC/ISO timestamp to IST (Asia/Kolkata) YYYY-MM-DD and HH:mm
@@ -1162,4 +1165,8 @@ async function start() {
   });
 }
 
-start();
+if (!process.env.VERCEL) {
+  start();
+}
+
+export default app;
