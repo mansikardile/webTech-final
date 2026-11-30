@@ -1,0 +1,459 @@
+[
+  {
+    "id": "INQ-RETELL-261130-3821",
+    "createdAt": "2026-11-30T17:18:46.837Z",
+    "fullName": "Mansi Kardile",
+    "phoneNumber": "7888048254",
+    "legalService": "Rental & Leave and License Agreements",
+    "preferredContactMethod": "Retell AI Voice Call",
+    "briefDescription": "Advocate AI Receptionist: नमस्ते! एडवोकेट नीलम करडिले के पुणे कार्यालय में आपका स्वागत है। बताइए, मैं आपकी क्या सहायता कर सकती हूँ?\nClient: मुझे अपॉइंटमेंट बुक करना है।\nAdvocate AI Receptionist: आप किस कानूनी सेवा के लिए अपॉइंटमेंट लेना चाहते हैं?\nClient:  मुझे रेंट एग्रीमेंट का काम करना है।\nAdvocate AI Receptionist: आप अपना पूरा नाम बताएँगे?\nClient:  मेरा पूरा नाम मानसी करडीले है।\nAdvocate AI Receptionist: आपका नाम मानसी करडीले है, सही है?\nClient:  हाँ, सही है।\nAdvocate AI Receptionist: आपका संपर्क फ़ोन नंबर क्या है?\nClient:  मेरा फोन नंबर 7888048254।\nAdvocate AI Receptionist: आपका ईमेल पता क्या है?\nClient:  मेरा ईमेल पता मानसी.करडीले05@gmail.com है।\nAdvocate AI Receptionist: पुष्टि के लिए, आपका ईमेल एम ए एन - एस आई डॉट के ए आर - डी आई एल - ई शून्य पाँच एट जी-मेल डॉट कॉम है, सही है?\nClient:  हाँ, डॉट नहीं है बीच में: मानसी.करडीले है।\nAdvocate AI Receptionist: आपकी बात थोड़ी अस्पष्ट है। कृपया ईमेल का पहला हिस्सा अक्षर-अक्षर बोलें, और जहाँ डॉट हो, वहाँ डॉट कहें।\nClient:  M-A-N-S-I, K-A-R-D-I-L-E। 05@gmail.com।\nAdvocate AI Receptionist: पुष्टि के लिए, आपका ईमेल एम ए एन - एस आई के ए आर - डी आई एल - ई शून्य पाँच एट जी-मेल डॉट कॉम है, सही है?\nClient:  हाँ, सही है।\nAdvocate AI Receptionist: आप कार्यालय में मिलकर परामर्श लेना चाहेंगी या ऑनलाइन?\nClient:  मुझे पहले ऑनलाइन बात करनी है।\nAdvocate AI Receptionist: ऑनलाइन परामर्श की उपलब्धता की पुष्टि करनी होगी। आप किस तारीख और समय पर बात करना चाहेंगी?\nClient:  मुझे कल बात करनी है। सुबह 9 बजे।\nClient: undefined\nClient: {\"available_slots\":[\"2026-12-01T09:00:00.000+05:30\",\"2026-12-01T09:30:00.000+05:30\"]}\nAdvocate AI Receptionist: मैं कल सुबह नौ बजे की उपलब्धता देखती हूँ।कल, एक दिसंबर को सुबह नौ बजे का समय उपलब्ध है। ऑनलाइन परामर्श की पुष्टि अभी नहीं हुई है। क्या मैं यह समय आपके लिए बुक करूँ?\nClient:  हाँ, कर दीजिए।\nClient: undefined\nAdvocate AI Receptionist: मैं आपके लिए यह समय बुक करने की कोशिश करती हूँ।आपका ऑनलाइन अपॉइंटमेंट कल, एक दिसंबर को सुबह नौ बजे बुक हो गया है। क्या मैं आपकी और कोई मदद कर सकती हूँ?\nClient: {\"status\":\"success\",\"data\":{\"id\":29716192,\"uid\":\"pybHKPvizqZ11NKytHjkwf\",\"title\":\"30 min meeting between Piyush Mali and Mansi Kardile\",\"description\":\"\",\"hosts\":[{\"id\":3406436,\"uuid\":\"6765fba5-4236-4e0f-ae13-1f9f5209f37a\",\"name\":\"Piyush Mali\",\"email\":\"piyushmali.work1@gmail.com\",\"displayEmail\":\"piyushmali.work1@gmail.com\",\"username\":\"piyush-mali-peifjg\",\"timeZone\":\"Asia/Calcutta\"}],\"status\":\"accepted\",\"cancellationReason\":\"\",\"cancelledByEmail\":\"\",\"rescheduledByEmail\":null,\"start\":\"2026-12-01T03:30:00.000Z\",\"end\":\"2026-12-01T04:00:00.000Z\",\"duration\":30,\"eventTypeId\":7657447,\"eventType\":{\"id\":7657447,\"slug\":\"30min\"},\"eventUuid\":null,\"meetingUrl\":\"https://meet.google.com/rns-jwta-hyc\",\"location\":\"https://meet.google.com/rns-jwta-hyc\",\"absentHost\":false,\"createdAt\":\"2026-11-30T17:18:27.720Z\",\"updatedAt\":\"2026-11-30T17:18:30.132Z\",\"metadata\":{},\"rating\":null,\"icsUid\":\"pybHKPvizqZ11NKytHjkwf@Cal.com\",\"attendees\":[{\"name\":\"Mansi Kardile\",\"email\":\"mansikardile05@gmail.com\",\"displayEmail\":\"mansikardile05@gmail.com\",\"timeZone\":\"Asia/Kolkata\",\"language\":\"en\",\"absent\":false}],\"bookingFieldsResponses\":{\"email\":\"mansikardile05@gmail.com\",\"name\":\"Mansi Kardile\",\"location\":{\"value\":\"integrations:google:meet\",\"optionValue\":\"\"},\"displayEmail\":\"mansikardile05@gmail.com\"},\"isPlatformManagedUserBooking\":false}}\nClient:  नहीं, थैंक यू। बस इतना ही।\nAdvocate AI Receptionist: नीलम करडीले लॉ ऑफिस की वेबसाइट पर आने के लिए धन्यवाद। आपका दिन शुभ हो।\nClient: undefined",
+    "aiSummary": "Client reached out regarding the preparation and statutory registration of a Rent Agreement (Leave & License) in Pune. Involves standard tenancy terms drafting, identity verification, and statutory biometric registration.",
+    "caseTitle": "Registered Rent Agreement / Leave & License Inquiry",
+    "urgency": "High",
+    "keyFacts": [
+      "Client requested assistance with drafting and registration of a Rent Agreement (Leave & License) in Pune."
+    ],
+    "checklist": [
+      "Government ID Proof (Aadhaar / PAN card)",
+      "Aadhaar & PAN cards of Licensor (Owner) and Licensee (Tenant)",
+      "Property Electricity Bill or Tax Receipt as ownership proof",
+      "Two witnesses with valid Aadhaar numbers for biometric verification"
+    ],
+    "recommendedNextStep": "Adv. Neelam Kardile's chamber to review caller query regarding Registered Rent Agreement / Leave & License Inquiry, verify documents (Government ID Proof (Aadhaar / PAN card)), and schedule an appointment.",
+    "language": "Hindi",
+    "source": "Retell AI Web Call",
+    "engine": "Legal Intelligence Parser (Local)",
+    "retellCallId": "call_f1af6ea67b4a8d2d5d7f6c48885",
+    "callDuration": 0,
+    "dynamicVariables": {
+      "customer_name": "Client",
+      "practice_area": "Property Title & Land Due Diligence",
+      "preferred_language": "Hindi",
+      "location": "Vishrantwadi, Pune, Maharashtra"
+    },
+    "consentAgreed": true,
+    "status": "Contacted",
+    "updatedAt": "2026-11-30T17:26:26.413Z",
+    "email": "mansikardile05@gmail.com"
+  },
+  {
+    "id": "INQ-RETELL-261130-6295",
+    "createdAt": "2026-11-30T16:32:23.217Z",
+    "fullName": "Retell Web Caller",
+    "phoneNumber": "Browser Voice Call",
+    "legalService": "General Legal Advisory & Consultation",
+    "preferredContactMethod": "Retell AI Voice Call",
+    "briefDescription": "Advocate AI Receptionist: Hello! Thank you for calling Neelam Kardile's ",
+    "aiSummary": "Client submitted an inquiry regarding general legal advisory and consultation for an upcoming matter.",
+    "caseTitle": "General Legal Consultation Inquiry",
+    "urgency": "Normal",
+    "keyFacts": [
+      "Client has submitted a preliminary inquiry requiring general legal advisory."
+    ],
+    "checklist": [
+      "Government ID Proof (Aadhaar / PAN card)",
+      "Any relevant contracts, receipts, or correspondence related to the matter"
+    ],
+    "recommendedNextStep": "Adv. Neelam Kardile's chamber to review caller query regarding General Legal Consultation Inquiry, verify documents (Government ID Proof (Aadhaar / PAN card)), and schedule an appointment.",
+    "language": "English / Multilingual",
+    "source": "Retell AI Web Call",
+    "engine": "Retell AI Web SDK",
+    "retellCallId": "call_533ca0ef2b0dfd51d5f4b5a7441",
+    "callDuration": 0,
+    "dynamicVariables": {
+      "customer_name": "Client",
+      "practice_area": "Property Title & Land Due Diligence",
+      "preferred_language": "Hindi",
+      "location": "Vishrantwadi, Pune, Maharashtra"
+    },
+    "consentAgreed": true,
+    "status": "Pending Review"
+  },
+  {
+    "id": "INQ-RETELL-261130-4001",
+    "createdAt": "2026-11-30T16:32:09.377Z",
+    "fullName": "Retell Web Caller",
+    "phoneNumber": "Browser Voice Call",
+    "legalService": "General Legal Advisory & Consultation",
+    "preferredContactMethod": "Retell AI Voice Call",
+    "briefDescription": "Advocate AI Receptionist: Hello! Thank you for calling Neelam Kardile's office. I'm the AI receptionist. I ",
+    "aiSummary": "Client submitted an inquiry regarding general legal advisory and consultation for an upcoming matter.",
+    "caseTitle": "General Legal Consultation Inquiry",
+    "urgency": "Normal",
+    "keyFacts": [
+      "Client has submitted a preliminary inquiry requiring general legal advisory."
+    ],
+    "checklist": [
+      "Government ID Proof (Aadhaar / PAN card)",
+      "Any relevant contracts, receipts, or correspondence related to the matter"
+    ],
+    "recommendedNextStep": "Adv. Neelam Kardile's chamber to review caller query regarding General Legal Consultation Inquiry, verify documents (Government ID Proof (Aadhaar / PAN card)), and schedule an appointment.",
+    "language": "English / Multilingual",
+    "source": "Retell AI Web Call",
+    "engine": "Retell AI Web SDK",
+    "retellCallId": "call_61c9669932d85bd4279225dc3d9",
+    "callDuration": 0,
+    "dynamicVariables": {
+      "customer_name": "Client",
+      "practice_area": "Property Title & Land Due Diligence",
+      "preferred_language": "English",
+      "location": "Vishrantwadi, Pune, Maharashtra"
+    },
+    "consentAgreed": true,
+    "status": "Pending Review"
+  },
+  {
+    "id": "INQ-RETELL-261029-4723",
+    "createdAt": "2026-10-29T03:08:10.383Z",
+    "fullName": "Retell Web Caller",
+    "phoneNumber": "Browser Voice Call",
+    "legalService": "Property Law & Title Verification",
+    "preferredContactMethod": "Retell AI Voice Call",
+    "briefDescription": "Client: (unintelligible audio)\nAdvocate AI Receptionist: Hello! Thank you for calling Neelam Kardile's office. I'm the AI receptionist. I can help you with information about our legal services, book a consultation, or manage an existing appointment. How may I help you \nClient: Hello? \nAdvocate AI Receptionist: Sorry, I didn't catch that. Could you please repeat or rephrase your question?\nClient: Okay. What services do you provide at Nilam's credit office? \nAdvocate AI Receptionist: Neelam Kardile Law Office offers property and title consultations, legal documents, civil and family court matters, and marriage registration services. What kind of help are you looking for?\nClient: Okay. I want so far family and court matters. For that, I would like to book an appointment for tomorrow, nine AM. \nAdvocate AI Receptionist: I can check availability for tomorrow at nine AM. First, may I have your full name?\nClient: Yeah. My name is, uh, Piyush Mali. \nAdvocate AI Receptionist: Just to confirm, your first name is Piyush, P I Y - U S H, and your last name is Mali, M A L - I, correct?\nClient: Yeah. That's correct. \nAdvocate AI Receptionist: What phone number should I use for your appointment?\nClient: Okay. My phone number is an Indian number with nine seven six six four four zero one seven six. \nAdvocate AI Receptionist: What email address should I use for the appointment?\nClient: My email address is piyush mali at g mail dot com. \nAdvocate AI Receptionist: Is that P I Y - U S H M A L - I at g-mail dot com, with no space?\nClient: Yeah. That's correct. \nAdvocate AI Receptionist: Would you prefer an in-person or online consultation?\nClient: I would like to refer an online consultation for tomorrow night \nAdvocate AI Receptionist: Is that tomorrow at nine PM, instead of nine AM?\nClient: No. Nine AM. \nClient: undefined\nAdvocate AI Receptionist: I'll check availability for tomorrow at nine AM.Nine AM tomorrow is available. I can't confirm whether an online consultation is supported. Would you like to proceed with the booking?\nClient: {\"available_slots\":[\"2026-10-30T09:00:00.000+05:30\",\"2026-10-30T09:30:00.000+05:30\"]}\nClient: Yeah. Proceed with the booking. \nClient: undefined\nAdvocate AI Receptionist: I'll submit your booking for tomorrow at nine AM. The online format hasn't been confirmed.Your online appointment is booked for Friday, October thirtieth, at nine AM. Is there anything \nClient: {\"status\":\"success\",\"data\":{\"id\":27821509,\"uid\":\"sbrwyfhzUjZmYGpoENSaN1\",\"title\":\"30 min meeting between Piyush Mali and Piyush Mali\",\"description\":\"\",\"hosts\":[{\"id\":3406436,\"uuid\":\"6765fba5-4236-4e0f-ae13-1f9f5209f37a\",\"name\":\"Piyush Mali\",\"email\":\"piyushmali.work1@gmail.com\",\"displayEmail\":\"piyushmali.work1@gmail.com\",\"username\":\"piyush-mali-peifjg\",\"timeZone\":\"Asia/Calcutta\"}],\"status\":\"accepted\",\"cancellationReason\":\"\",\"cancelledByEmail\":\"\",\"rescheduledByEmail\":null,\"start\":\"2026-10-30T03:30:00.000Z\",\"end\":\"2026-10-30T04:00:00.000Z\",\"duration\":30,\"eventTypeId\":7657447,\"eventType\":{\"id\":7657447,\"slug\":\"30min\"},\"eventUuid\":null,\"meetingUrl\":\"https://meet.google.com/hih-iyhv-mnm\",\"location\":\"https://meet.google.com/hih-iyhv-mnm\",\"absentHost\":false,\"createdAt\":\"2026-10-29T03:08:00.933Z\",\"updatedAt\":\"2026-10-29T03:08:03.502Z\",\"metadata\":{},\"rating\":null,\"icsUid\":\"sbrwyfhzUjZmYGpoENSaN1@Cal.com\",\"attendees\":[{\"name\":\"Piyush Mali\",\"email\":\"piyushmali@gmail.com\",\"displayEmail\":\"piyushmali@gmail.com\",\"timeZone\":\"Asia/Kolkata\",\"language\":\"en\",\"absent\":false}],\"bookingFieldsResponses\":{\"email\":\"piyushmali@gmail.com\",\"name\":\"Piyush Mali\",\"location\":{\"value\":\"integrations:google:meet\",\"optionValue\":\"\"},\"displayEmail\":\"piyushmali@gmail.com\"},\"isPlatformManagedUserBooking\":false}}",
+    "aiSummary": "Client requested legal title due diligence, 30-year search report, and scrutiny of 7/12 extract / Index II records for a property transaction in Pune.",
+    "caseTitle": "Property Purchase & Title Verification Matter",
+    "urgency": "Normal",
+    "keyFacts": [
+      "Client seeks title search and document scrutiny for an immovable property transaction in Pune."
+    ],
+    "checklist": [
+      "Government ID Proof (Aadhaar / PAN card)",
+      "Updated 7/12 Extract (सातबारा) / Property Card (मालमत्ता पत्रक)",
+      "Index II (सूची क्रमांक २) & Previous Chain of Title Deeds",
+      "Sanctioned Building Plan & Commencement/Completion Certificate",
+      "Encumbrance Certificate & Tax Receipts"
+    ],
+    "recommendedNextStep": "Adv. Neelam Kardile's chamber to review caller query regarding Property Purchase & Title Verification Matter, verify documents (Government ID Proof (Aadhaar / PAN card)), and schedule an appointment.",
+    "language": "English / Multilingual",
+    "source": "Retell AI Web Call",
+    "engine": "Retell AI Web SDK",
+    "retellCallId": "call_760d91afca157cc56f3c8def78a",
+    "callDuration": 0,
+    "dynamicVariables": {
+      "customer_name": "Client",
+      "practice_area": "Property Title & Land Due Diligence",
+      "location": "Vishrantwadi, Pune, Maharashtra"
+    },
+    "consentAgreed": true,
+    "status": "Pending Review"
+  },
+  {
+    "id": "INQ-RETELL-261029-6592",
+    "createdAt": "2026-10-29T02:57:55.516Z",
+    "fullName": "Retell Web Caller",
+    "phoneNumber": "Browser Voice Call",
+    "legalService": "Property Law & Title Verification",
+    "preferredContactMethod": "Retell AI Voice Call",
+    "briefDescription": "Advocate AI Receptionist: Hello! Thank you for calling Neelam Kardile's office. I'm the AI receptionist. I can help you with information about our legal services, book a consultation, or manage an existing appointment. How may I help you today?\nClient: Okay. I would like to book an appointment for tomorrow nine AM, for legal consultation services about property management. And my name is p I y u s h a p m I r a m m a l I. My phone number is nine seven six six four four zero one seven six, and India number. Please book me the appointment for tomorrow nine AM. \nAdvocate AI Receptionist: I can help with a property consultation. Could you say your full name once more so I can confirm it?\nClient: Okay. My full name is p I y u s h m a l I. \nAdvocate AI Receptionist: Is your full name P I Y - U S H M A L - I?\nClient: Yeah. That's correct. \nAdvocate AI Receptionist: What email address should I use for the appointment?\nClient: My email address is p r y u s h at g mail dot com. \nAdvocate AI Receptionist: Is your email P R Y - U S H at g-mail dot com?\nClient: Yeah. That's correct. \nAdvocate AI Receptionist: Would you prefer an in-person or online consultation?\nClient: (unintelligible audio)\nAdvocate AI Receptionist: Sorry, I didn't catch that. Would you prefer an ",
+    "aiSummary": "Client requested legal title due diligence, 30-year search report, and scrutiny of 7/12 extract / Index II records for a property transaction in Pune.",
+    "caseTitle": "Property Purchase & Title Verification Matter",
+    "urgency": "Normal",
+    "keyFacts": [
+      "Client seeks title search and document scrutiny for an immovable property transaction in Pune."
+    ],
+    "checklist": [
+      "Government ID Proof (Aadhaar / PAN card)",
+      "Updated 7/12 Extract (सातबारा) / Property Card (मालमत्ता पत्रक)",
+      "Index II (सूची क्रमांक २) & Previous Chain of Title Deeds",
+      "Sanctioned Building Plan & Commencement/Completion Certificate",
+      "Encumbrance Certificate & Tax Receipts"
+    ],
+    "recommendedNextStep": "Adv. Neelam Kardile's chamber to review caller query regarding Property Purchase & Title Verification Matter, verify documents (Government ID Proof (Aadhaar / PAN card)), and schedule an appointment.",
+    "language": "English / Multilingual",
+    "source": "Retell AI Web Call",
+    "engine": "Retell AI Web SDK",
+    "retellCallId": "call_5f9ca46225bb5f07fc6926bb4e8",
+    "callDuration": 0,
+    "dynamicVariables": {
+      "customer_name": "Client",
+      "practice_area": "Property Title & Land Due Diligence",
+      "location": "Vishrantwadi, Pune, Maharashtra"
+    },
+    "consentAgreed": true,
+    "status": "Pending Review"
+  },
+  {
+    "id": "INQ-RETELL-261029-7900",
+    "createdAt": "2026-10-29T02:55:35.363Z",
+    "fullName": "Retell Web Caller",
+    "phoneNumber": "Browser Voice Call",
+    "legalService": "General Legal Advisory & Consultation",
+    "preferredContactMethod": "Retell AI Voice Call",
+    "briefDescription": "Advocate AI Receptionist: Hello! Thank you for calling Neelam Kardile's office. I'm the AI receptionist. I can help you with information about our legal services, book a consultation, or manage an existing appointment. How may I help you today?\nClient: I want to book an appointment. \nAdvocate AI Receptionist: What legal service would you like help with?\nClient: (unintelligible audio)\nAdvocate AI Receptionist: Sorry, I didn't catch that. What legal service do you need help with?\nClient: (unintelligible audio)\nAdvocate AI Receptionist: I'm still having trouble hearing you. Could you repeat or rephrase what you need help with?\nClient: (unintelligible audio)\nAdvocate AI Receptionist: I'm sorry, I still can't understand you. Could you check your microphone and try again?\nClient: (unintelligible audio)\nAdvocate AI Receptionist: Please check that your browser has microphone access, then try again.\nClient: (unintelligible audio)\nAdvocate AI Receptionist: I'm sorry, I still can't make out what you're saying. Please try speaking closer to your microphone.\nClient: (unintelligible audio)\nAdvocate AI Receptionist: I'm still unable to hear you clearly. Please check your microphone settings, or contact the office directly using its verified contact details.\nClient: Hello? \nAdvocate AI Receptionist: Hello, I can hear you now. What legal service would you \nClient: Yeah. It's service that we provide. \nAdvocate AI Receptionist: Could you tell me which legal service you'd like an appointment for?\nClient: Hello? \nClient: (unintelligible audio)\nAdvocate AI Receptionist: Hello, I'm here. Could you repeat which legal service you need help with?",
+    "aiSummary": "Client submitted an inquiry regarding general legal advisory and consultation for an upcoming matter.",
+    "caseTitle": "General Legal Consultation Inquiry",
+    "urgency": "Normal",
+    "keyFacts": [
+      "Client has submitted a preliminary inquiry requiring general legal advisory."
+    ],
+    "checklist": [
+      "Government ID Proof (Aadhaar / PAN card)",
+      "Any relevant contracts, receipts, or correspondence related to the matter"
+    ],
+    "recommendedNextStep": "Adv. Neelam Kardile's chamber to review caller query regarding General Legal Consultation Inquiry, verify documents (Government ID Proof (Aadhaar / PAN card)), and schedule an appointment.",
+    "language": "English / Multilingual",
+    "source": "Retell AI Web Call",
+    "engine": "Retell AI Web SDK",
+    "retellCallId": "call_688954486a8c1c71ab0ba17caf8",
+    "callDuration": 0,
+    "dynamicVariables": {
+      "customer_name": "Client",
+      "practice_area": "Property Title & Land Due Diligence",
+      "location": "Vishrantwadi, Pune, Maharashtra"
+    },
+    "consentAgreed": true,
+    "status": "Pending Review"
+  },
+  {
+    "id": "INQ-VOICE-NK-261028-8455",
+    "createdAt": "2026-10-28T02:48:54.507Z",
+    "fullName": "Voice Caller",
+    "phoneNumber": "Provided via Voice",
+    "legalService": "General Legal Advisory & Consultation",
+    "preferredContactMethod": "AI Voice Helpline",
+    "briefDescription": "I don't need your help",
+    "aiSummary": "Client submitted an inquiry regarding general legal advisory and consultation for an upcoming matter.",
+    "caseTitle": "General Legal Consultation Inquiry",
+    "urgency": "Normal",
+    "keyFacts": [
+      "Client has submitted a preliminary inquiry requiring general legal advisory."
+    ],
+    "checklist": [
+      "Government ID Proof (Aadhaar / PAN card)",
+      "Any relevant contracts, receipts, or correspondence related to the matter"
+    ],
+    "recommendedNextStep": "Adv. Neelam Kardile's chamber to review caller query regarding General Legal Consultation Inquiry, verify documents (Government ID Proof (Aadhaar / PAN card)), and schedule an appointment.",
+    "language": "English",
+    "source": "AI Voice Assistant Call",
+    "engine": "Legal Intelligence Parser (Local)",
+    "consentAgreed": true,
+    "status": "Pending Review"
+  },
+  {
+    "id": "INQ-VOICE-NK-261021-1904",
+    "createdAt": "2026-10-21T18:21:36.839Z",
+    "fullName": "neelam",
+    "phoneNumber": "7888048254",
+    "legalService": "Registered Rent Agreement (Leave & License)",
+    "preferredContactMethod": "AI Voice Helpline",
+    "briefDescription": "I want to make a rent agreement",
+    "aiSummary": "Client reached out via Voice Helpline requesting legal drafting and statutory registration of a Rent Agreement (Leave & License) in Pune. Standard residential/commercial tenancy clauses, police verification, and biometric registration required.",
+    "caseTitle": "Registered Rent Agreement / Leave & License Inquiry",
+    "urgency": "Normal",
+    "keyFacts": [
+      "Matter concerns tenancy, rent agreement registration, or residential/commercial leasing in Pune."
+    ],
+    "checklist": [
+      "Government ID Proof (Aadhaar / PAN card)",
+      "Aadhaar & PAN cards of Licensor (Owner) and Licensee (Tenant)",
+      "Property Electricity Bill or Tax Receipt as ownership proof",
+      "Witness Aadhaar numbers & biometric scheduling details"
+    ],
+    "recommendedNextStep": "Adv. Neelam Kardile's chamber to review caller query, verify document availability (Government ID Proof (Aadhaar / PAN card)), and schedule an in-person or telephonic consultation.",
+    "language": "English",
+    "source": "AI Voice Assistant Call",
+    "engine": "Legal Intelligence Parser (Local)",
+    "consentAgreed": true,
+    "status": "Pending Review"
+  },
+  {
+    "id": "INQ-VOICE-NK-261021-2271",
+    "createdAt": "2026-10-21T17:05:49.357Z",
+    "fullName": "गणेश शिंदे",
+    "phoneNumber": "9822001122",
+    "legalService": "Property Law & Title Verification",
+    "preferredContactMethod": "AI Voice Helpline",
+    "briefDescription": "वारसा हक्क आणि मृत्युपत्र नोंदणी करायची आहे. कागदपत्रे काय लागतील?",
+    "aiSummary": "Client reached out via voice helpline regarding property law & title verification. The caller stated: \"वारसा हक्क आणि मृत्युपत्र नोंदणी करायची आहे. कागदपत्रे काय लागतील?\". Urgency assessed as Normal.",
+    "caseTitle": "Property Purchase / Title Verification Matter",
+    "urgency": "Normal",
+    "keyFacts": [
+      "Client is seeking verification or legal guidance regarding real estate / immovable property."
+    ],
+    "checklist": [
+      "Government ID Proof (Aadhaar / PAN card)",
+      "Updated 7/12 Extract (सातबारा) / Property Card (मालमत्ता पत्रक)",
+      "Index II (सूची क्रमांक २) & Previous Chain of Title Deeds",
+      "Sanctioned Building Plan & Commencement/Completion Certificate",
+      "Encumbrance Certificate & Tax Receipts"
+    ],
+    "recommendedNextStep": "Adv. Neelam Kardile's chamber to review caller query, verify document availability (Government ID Proof (Aadhaar / PAN card)), and schedule an in-person or telephonic consultation.",
+    "language": "Marathi",
+    "source": "AI Voice Assistant Call",
+    "engine": "Legal Intelligence Parser (Local)",
+    "consentAgreed": true,
+    "status": "Pending Review"
+  },
+  {
+    "id": "INQ-VOICE-NK-261021-2253",
+    "createdAt": "2026-10-21T16:56:33.050Z",
+    "fullName": "Voice Caller",
+    "phoneNumber": "Provided via Voice",
+    "legalService": "Rental & Leave and License Agreements",
+    "preferredContactMethod": "AI Voice Helpline",
+    "briefDescription": "मला प्रिंट एग्रीमेंट करायची आहे  फ्रेंड ॲग्रीमेंट  ॲग्रीमेंट",
+    "aiSummary": "Client reached out via voice helpline regarding rental & leave and license agreements. The caller stated: \"मला प्रिंट एग्रीमेंट करायची आहे  फ्रेंड ॲग्रीमेंट  ॲग्रीमेंट\". Urgency assessed as Normal.",
+    "caseTitle": "Leave & License / Tenancy Agreement Inquiry",
+    "urgency": "Normal",
+    "keyFacts": [
+      "Matter concerns tenancy, rent agreement registration, or residential/commercial leasing in Pune."
+    ],
+    "checklist": [
+      "Government ID Proof (Aadhaar / PAN card)",
+      "Aadhaar & PAN cards of Licensor (Owner) and Licensee (Tenant)",
+      "Property Electricity Bill or Tax Receipt as ownership proof",
+      "Witness Aadhaar numbers & biometric scheduling details"
+    ],
+    "recommendedNextStep": "Adv. Neelam Kardile's chamber to review caller query, verify document availability (Government ID Proof (Aadhaar / PAN card)), and schedule an in-person or telephonic consultation.",
+    "language": "Marathi",
+    "source": "AI Voice Assistant Call",
+    "engine": "Legal Intelligence Parser (Local)",
+    "consentAgreed": true,
+    "status": "Pending Review"
+  },
+  {
+    "id": "INQ-VOICE-NK-261021-5807",
+    "createdAt": "2026-10-21T16:52:46.666Z",
+    "fullName": "Vikram Joshi",
+    "phoneNumber": "9822776655",
+    "legalService": "Property Law & Title Verification",
+    "preferredContactMethod": "AI Voice Helpline",
+    "briefDescription": "Need urgent legal help, received an illegal notice regarding my ancestral property and need injunction order before next court date.",
+    "aiSummary": "Client reached out via voice helpline regarding property law & title verification. The caller stated: \"Need urgent legal help, received an illegal notice regarding my ancestral property and need injunction order before next court date.\". Urgency assessed as High.",
+    "caseTitle": "Property Purchase / Title Verification Matter",
+    "urgency": "High",
+    "keyFacts": [
+      "Client is seeking verification or legal guidance regarding real estate / immovable property."
+    ],
+    "checklist": [
+      "Government ID Proof (Aadhaar / PAN card)",
+      "Updated 7/12 Extract (सातबारा) / Property Card (मालमत्ता पत्रक)",
+      "Index II (सूची क्रमांक २) & Previous Chain of Title Deeds",
+      "Sanctioned Building Plan & Commencement/Completion Certificate",
+      "Encumbrance Certificate & Tax Receipts"
+    ],
+    "recommendedNextStep": "Adv. Neelam Kardile's chamber to review caller query, verify document availability (Government ID Proof (Aadhaar / PAN card)), and schedule an in-person or telephonic consultation.",
+    "language": "English",
+    "source": "AI Voice Assistant Call",
+    "engine": "Legal Intelligence Parser (Local)",
+    "consentAgreed": true,
+    "status": "Pending Review"
+  },
+  {
+    "id": "INQ-VOICE-NK-261021-5825",
+    "createdAt": "2026-10-21T16:52:40.443Z",
+    "fullName": "अनिल शर्मा",
+    "phoneNumber": "9822998877",
+    "legalService": "Rental & Leave and License Agreements",
+    "preferredContactMethod": "AI Voice Helpline",
+    "briefDescription": "किराएदार के साथ रजिस्टर्ड रेंट एग्रीमेंट बनवाना है, क्या दस्तावेज लगेंगे?",
+    "aiSummary": "Client reached out via voice helpline regarding rental & leave and license agreements. The caller stated: \"किराएदार के साथ रजिस्टर्ड रेंट एग्रीमेंट बनवाना है, क्या दस्तावेज लगेंगे?\". Urgency assessed as Normal.",
+    "caseTitle": "Leave & License / Tenancy Agreement Inquiry",
+    "urgency": "Normal",
+    "keyFacts": [
+      "Matter concerns tenancy, rent agreement registration, or residential/commercial leasing in Pune."
+    ],
+    "checklist": [
+      "Government ID Proof (Aadhaar / PAN card)",
+      "Aadhaar & PAN cards of Licensor (Owner) and Licensee (Tenant)",
+      "Property Electricity Bill or Tax Receipt as ownership proof",
+      "Witness Aadhaar numbers & biometric scheduling details"
+    ],
+    "recommendedNextStep": "Adv. Neelam Kardile's chamber to review caller query, verify document availability (Government ID Proof (Aadhaar / PAN card)), and schedule an in-person or telephonic consultation.",
+    "language": "Hindi",
+    "source": "AI Voice Assistant Call",
+    "engine": "Legal Intelligence Parser (Local)",
+    "consentAgreed": true,
+    "status": "Pending Review"
+  },
+  {
+    "id": "INQ-VOICE-NK-261021-4765",
+    "createdAt": "2026-10-21T16:51:30.927Z",
+    "fullName": "अनिल शर्मा",
+    "phoneNumber": "9822998877",
+    "legalService": "General Legal Advisory & Consultation",
+    "preferredContactMethod": "AI Voice Helpline",
+    "briefDescription": "किराएदार के साथ रजिस्टर्ड रेंट एग्रीमेंट बनवाना है, क्या दस्तावेज लगेंगे?",
+    "aiSummary": "Client reached out via voice helpline regarding general legal advisory & consultation. The caller stated: \"किराएदार के साथ रजिस्टर्ड रेंट एग्रीमेंट बनवाना है, क्या दस्तावेज लगेंगे?\". Urgency assessed as Normal.",
+    "caseTitle": "General Legal Consultation Inquiry",
+    "urgency": "Normal",
+    "keyFacts": [
+      "Client has submitted a preliminary inquiry requiring general legal advisory."
+    ],
+    "checklist": [
+      "Government ID Proof (Aadhaar / PAN card)",
+      "Any relevant contracts, receipts, or correspondence related to the matter"
+    ],
+    "recommendedNextStep": "Adv. Neelam Kardile's chamber to review caller query, verify document availability (Government ID Proof (Aadhaar / PAN card)), and schedule an in-person or telephonic consultation.",
+    "language": "Hindi",
+    "source": "AI Voice Assistant Call",
+    "engine": "Legal Intelligence Parser (Local)",
+    "consentAgreed": true,
+    "status": "Pending Review"
+  },
+  {
+    "id": "INQ-VOICE-NK-261021-3525",
+    "createdAt": "2026-10-21T16:51:22.884Z",
+    "fullName": "सचिन कदम",
+    "phoneNumber": "9822123456",
+    "legalService": "Property Law & Title Verification",
+    "preferredContactMethod": "AI Voice Helpline",
+    "briefDescription": "आम्ही विश्रांतवाडीत फ्लॅट खरेदी करत आहोत, ३० वर्षांचा सर्च रिपोर्ट आणि सातबारा तपासणी हवी आहे.",
+    "aiSummary": "Client reached out via voice helpline regarding property law & title verification. The caller stated: \"आम्ही विश्रांतवाडीत फ्लॅट खरेदी करत आहोत, ३० वर्षांचा सर्च रिपोर्ट आणि सातबारा तपासणी हवी आहे.\". Urgency assessed as Normal.",
+    "caseTitle": "Property Purchase / Title Verification Matter",
+    "urgency": "Normal",
+    "keyFacts": [
+      "Client is seeking verification or legal guidance regarding real estate / immovable property."
+    ],
+    "checklist": [
+      "Government ID Proof (Aadhaar / PAN card)",
+      "Updated 7/12 Extract (सातबारा) / Property Card (मालमत्ता पत्रक)",
+      "Index II (सूची क्रमांक २) & Previous Chain of Title Deeds",
+      "Sanctioned Building Plan & Commencement/Completion Certificate",
+      "Encumbrance Certificate & Tax Receipts"
+    ],
+    "recommendedNextStep": "Adv. Neelam Kardile's chamber to review caller query, verify document availability (Government ID Proof (Aadhaar / PAN card)), and schedule an in-person or telephonic consultation.",
+    "language": "Marathi",
+    "source": "AI Voice Assistant Call",
+    "engine": "Legal Intelligence Parser (Local)",
+    "consentAgreed": true,
+    "status": "Pending Review"
+  },
+  {
+    "id": "INQ-VOICE-NK-261021-1035",
+    "createdAt": "2026-10-21T16:51:14.837Z",
+    "fullName": "???? ???",
+    "phoneNumber": "9822123456",
+    "legalService": "General Legal Advisory & Consultation",
+    "preferredContactMethod": "AI Voice Helpline",
+    "briefDescription": "????? ????????????? ????? ????? ??? ????, ?? ???????? ???? ??????? ??? ??????? ?????? ??? ???.",
+    "aiSummary": "Client reached out via voice helpline regarding general legal advisory & consultation. The caller stated: \"????? ????????????? ????? ????? ??? ????, ?? ???????? ???? ??????? ??? ??????? ?????? ??? ???.\". Urgency assessed as Normal.",
+    "caseTitle": "General Legal Consultation Inquiry",
+    "urgency": "Normal",
+    "keyFacts": [
+      "Client has submitted a preliminary inquiry requiring general legal advisory."
+    ],
+    "checklist": [
+      "Government ID Proof (Aadhaar / PAN card)",
+      "Any relevant contracts, receipts, or correspondence related to the matter"
+    ],
+    "recommendedNextStep": "Adv. Neelam Kardile's chamber to review caller query, verify document availability (Government ID Proof (Aadhaar / PAN card)), and schedule an in-person or telephonic consultation.",
+    "language": "Marathi",
+    "source": "AI Voice Assistant Call",
+    "engine": "Legal Intelligence Parser (Local)",
+    "consentAgreed": true,
+    "status": "Pending Review"
+  },
+  {
+    "id": "INQ-NK-261015-8075",
+    "createdAt": "2026-10-15T03:06:38.054Z",
+    "fullName": "Ajay Deshmukh",
+    "phoneNumber": "9822123456",
+    "email": "ajay@example.com",
+    "legalService": "Property Legal Consultation & Due Diligence",
+    "preferredContactMethod": "Phone Call",
+    "briefDescription": "I am purchasing a residential apartment in Vishrantwadi and need title verification of past 30 years and 7/12 records.",
+    "consentAgreed": true,
+    "status": "Pending Review"
+  }
+]
